@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atmospheric Frontend Design"
+  short_description: "Stable rules for atmospheric frontend UI"
+  default_prompt: "Use $atmospheric-frontend-design-skill to design or refine a frontend page with stable product mood, layout, component, motion, and acceptance rules."
